@@ -1,0 +1,4 @@
+- Never use test labels to choose thresholds or hyperparameters.
+- Fit imputation and scaling parameters exclusively on the training set.
+- Use fixed random seeds and repeat each experiment at least 5 times.
+- Save all figures in `results/figures/` and all tables in `results/`.
